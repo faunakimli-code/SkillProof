@@ -1,4 +1,3 @@
-# SkillProof - Blockchain Apprenticeship Verification System
 
 ## Overview
 
